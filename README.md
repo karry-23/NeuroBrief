@@ -13,52 +13,6 @@ Saransh AI (formerly CONCISO) is an advanced NLP application that performs abstr
 * **Text-to-Speech (TTS):** Automatically generates an audio playback of the summary using gTTS.
 * **Interactive UI:** Built entirely in Streamlit for an easy-to-use web interface.
 
-## Project Architecture
-
-```text
-NeuroBrief/
-│
-├── core/
-│   ├── __init__.py
-│   ├── document_parser.py  # Handles parsing of TXT and PDF files using PyMuPDF
-│   ├── summarizer.py       # Wrapper around HuggingFace pipelines for abstractive models
-│   ├── extractor.py        # Keyword and key point extraction using KeyBERT
-│   ├── evaluator.py        # ROUGE-score calculation wrapper
-│   └── tts.py              # Text-to-speech generation using gTTS
-│
-├── temp_audio/             # Auto-generated directory for temporary TTS mp3 files
-├── app.py                  # Main Streamlit UI
-├── requirements.txt        # Python dependencies
-└── README.md               # Documentation
-```
-
-## Installation Steps
-
-1. **Clone or setup the repository** locally in your workspace.
-2. **Create a virtual environment** (Recommended):
-   ```bash
-   python -m venv venv
-   # On Windows:
-   venv\Scripts\activate
-   # On Mac/Linux:
-   source venv/bin/activate
-   ```
-3. **Install the dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-   *(Note: Installing `torch` and `transformers` might take a few minutes depending on your internet connection).*
-
-## How to Run Locally
-
-1. Open your terminal and ensure your virtual environment is activated.
-2. Run the Streamlit application:
-   ```bash
-   streamlit run app.py
-   ```
-3. A browser window will automatically open at `http://localhost:8501`.
-4. *Note on first run:* The application will download the HuggingFace models (`BART` and `mT5`) upon the first summarization attempt. This may take a few minutes (approx. 1.5GB to 2GB download).
-
 ## Sample Input & Expected Output
 
 ### Input
