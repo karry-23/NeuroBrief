@@ -1,0 +1,9 @@
+transformers
+torch
+streamlit
+PyMuPDF
+rouge-score
+gtts
+keybert
+scikit-learn
+nltk
