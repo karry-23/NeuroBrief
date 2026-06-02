@@ -1,6 +1,6 @@
-# Saransh AI - Modern Abstractive Text Summarization
+# Neuro Brief - Modern Abstractive Text Summarization
 
-Saransh AI (formerly CONCISO) is an advanced NLP application that performs abstractive text summarization using state-of-the-art transformer models. It goes beyond simple sentence extraction by understanding context and generating concise, human-like summaries.
+Neuro Brief (formerly CONCISO) is an advanced NLP application that performs abstractive text summarization using state-of-the-art transformer models. It goes beyond simple sentence extraction by understanding context and generating concise, human-like summaries.
 
 ## Features
 
